@@ -4,7 +4,7 @@
 
 A non-exhaustive list of free custom server backend implementations for various online games that can be [self-hosted](https://en.wikipedia.org/wiki/Self-hosting_\(network\)).
 
-This list is partially inspired by [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐ 341,328 | 🐛 0 | 📅 2026-11-28, go check them out for cool self-hosted goodies!
+This list is partially inspired by [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐ 341,630 | 🐛 0 | 📅 2026-11-28, go check them out for cool self-hosted goodies!
 
 Contributions are always appreciated, check the [Contributing](#contributing) section for more details!
 
@@ -81,7 +81,7 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed and published by Innersloth.
 
-* 🟩 [Impostor](https://github.com/Impostor/Impostor) ⭐ 2,380 | 🐛 40 | 🌐 C# | 📅 2026-11-16 `C#/GPL-3.0`
+* 🟩 [Impostor](https://github.com/Impostor/Impostor) ⭐ 2,381 | 🐛 40 | 🌐 C# | 📅 2026-11-16 `C#/GPL-3.0`
 
 ***
 
@@ -111,7 +111,7 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed by Hypergryph. Published by Hypergryph in China, Ariel in Taiwan, Hong Kong and Macau, and Gryphline worldwide.
 
-* 🟩 [perlica-rs](https://github.com/Yoshk4e/perlica-rs) ⭐ 72 | 🐛 0 | 🌐 Rust | 📅 2026-11-02[^2] `Rust/AGPL-3.0`
+* 🟩 [perlica-rs](https://github.com/Yoshk4e/perlica-rs) ⭐ 73 | 🐛 0 | 🌐 Rust | 📅 2026-11-02[^2] `Rust/AGPL-3.0`
 
 ***
 
@@ -139,7 +139,7 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed and published by Westwood Studios (now Electronic Arts).
 
-* 🟩 [OpenRA](https://github.com/OpenRA/OpenRA) ⭐ 17,859 | 🐛 1,649 | 🌐 C# | 📅 2026-11-22 `C#/GPL-3.0`
+* 🟩 [OpenRA](https://github.com/OpenRA/OpenRA) ⭐ 17,869 | 🐛 1,650 | 🌐 C# | 📅 2026-11-22 `C#/GPL-3.0`
 
 ***
 
@@ -149,7 +149,7 @@ Different server implementations will be categorized by the games that they're u
 > Developed by Cygames. Published by Nintendo. This game had reached End of Service since November 2022.
 
 * 🟩 [Dawnshard](https://github.com/SapiensAnatis/Dawnshard) ⭐ 156 | 🐛 65 | 🌐 C# | 📅 2026-11-16 `C#/MIT`
-* 🟩 [Orchis](https://github.com/CerisWhite/Orchis) ⭐ 25 | 🐛 1 | 🌐 JavaScript | 📅 2026-06-10 `JavaScript/Custom`
+* 🟩 [Orchis](https://github.com/CerisWhite/Orchis) ⭐ 26 | 🐛 1 | 🌐 JavaScript | 📅 2026-06-10 `JavaScript/Custom`
 
 ***
 
@@ -160,7 +160,7 @@ Different server implementations will be categorized by the games that they're u
 
 * 🟥 [Single Player Tarkov](https://github.com/sp-tarkov/server) ⚠️ Archived `TypeScript/NCSA`
   * 🟥 [C# Rewrite](https://github.com/sp-tarkov/server-csharp) ⚠️ Archived `C#/CC-BY-NC-SA-4.0`
-* 🟩 [SP-Tushonka](https://github.com/SP-Tushonka/server-csharp) ⭐ 70 | 🐛 65 | 🌐 C# | 📅 2026-11-25 `C#/CC-BY-NC-SA-4.0`
+* 🟩 [SP-Tushonka](https://github.com/SP-Tushonka/server-csharp) ⭐ 70 | 🐛 47 | 🌐 C# | 📅 2026-11-29 `C#/CC-BY-NC-SA-4.0`
 
 ***
 
@@ -200,7 +200,7 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed by miHoYo. Published by miHoYo in China, Nijigen Games in Taiwan, Hong Kong and Macau, Funtap in Vietnam, and HoYoverse worldwide.
 
-* 🟥 [KianaBH3](https://github.com/MikuLeaks/KianaBH3) ⭐ 139 | 🐛 1 | 🌐 C# | 📅 2025-11-07 `C#/ARR`
+* 🟥 [KianaBH3](https://github.com/MikuLeaks/KianaBH3) ⭐ 140 | 🐛 1 | 🌐 C# | 📅 2025-11-07 `C#/ARR`
 * 🟩 [PemukulPaku](https://git.ely.my.id/MoleMole/PemukulPaku) `C#/ARR`
 
 ***
@@ -210,7 +210,7 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed by miHoYo. Published by miHoYo in China, Nijigen Games in Taiwan, Hong Kong and Macau, 3T Online in Vietnam, and HoYoverse worldwide.
 
-* 🟥 [LunarCore](https://github.com/Melledy/LunarCore) ⭐ 1,436 | 🐛 27 | 🌐 Java | 📅 2026-05-27 `Java/AGPL-3.0`
+* 🟥 [LunarCore](https://github.com/Melledy/LunarCore) ⭐ 1,437 | 🐛 27 | 🌐 Java | 📅 2026-05-27 `Java/AGPL-3.0`
 * 🟥 [KazusaHSR\_0.56](https://github.com/Hiro420/KazusaHSR_0.56) ⭐ 8 | 🐛 0 | 🌐 C# | 📅 2026-05-15 `C#/AGPL-3.0`
 * 🟩 [DanhengServer](https://github.com/DB-Sky/DanhengServer-OpenSource) ⭐ 3 | 🐛 0 | 📅 2025-12-27 `C#/AGPL-3.0`
   * 🟥 [March7thHoney](https://github.com/Mar7thLover/March7thHoney-OpenSource) ⭐ 47 | 🐛 3 | 🌐 C# | 📅 2026-11-16[^4]
@@ -242,10 +242,10 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed and published by Mojang Studios.
 
-* 🟩 [Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) ⭐ 13,123 | 🐛 656 | 🌐 Rust | 📅 2026-11-28 `Rust/MIT`
+* 🟩 [Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) ⭐ 13,132 | 🐛 505 | 🌐 Rust | 📅 2026-11-29 `Rust/MIT`
 * 🟥 [PocketMine-MP](https://github.com/pmmp/PocketMine-MP) ⚠️ Archived `PHP/LGPL-3.0`
 * 🟩 [FerrumC](https://github.com/ferrumc-rs/ferrumc) ⭐ 2,481 | 🐛 26 | 🌐 Rust | 📅 2026-11-04 `Rust/MIT`
-* 🟩 [SteelMC](https://github.com/Steel-Foundation/SteelMC) ⭐ 1,027 | 🐛 84 | 🌐 Rust | 📅 2026-11-28 `Rust/AGPL-3.0`
+* 🟩 [SteelMC](https://github.com/Steel-Foundation/SteelMC) ⭐ 1,027 | 🐛 87 | 🌐 Rust | 📅 2026-11-29 `Rust/AGPL-3.0`
 
 ***
 
@@ -254,7 +254,7 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed by Applibot. Published by Square Enix. This game had reached End of Service since April 2024.
 
-* 🟩 [Lunar Tear](https://github.com/Walter-Sparrow/lunar-tear) ⭐ 1,125 | 🐛 1 | 🌐 Go | 📅 2026-11-26 `Go/MIT`
+* 🟩 [Lunar Tear](https://github.com/Walter-Sparrow/lunar-tear) ⭐ 1,126 | 🐛 1 | 🌐 Go | 📅 2026-11-26 `Go/MIT`
 
 ***
 
@@ -265,9 +265,9 @@ Different server implementations will be categorized by the games that they're u
 
 * 🟧 [bancho.py](https://github.com/osuAkatsuki/bancho.py) ⭐ 286 | 🐛 63 | 🌐 Python | 📅 2026-11-16 `Python/MIT`
   * 🟩 [bancho.py-ex](https://github.com/osu-NoLimits/bancho.py-ex) ⭐ 14 | 🐛 6 | 🌐 Python | 📅 2026-07-24
-* 🟩 [Titanic](https://github.com/osuTitanic/titanic) ⭐ 59 | 🐛 15 | 🌐 Go | 📅 2026-11-28 `Python/MIT`
+* 🟩 [Titanic](https://github.com/osuTitanic/titanic) ⭐ 60 | 🐛 15 | 🌐 Go | 📅 2026-11-28 `Python/MIT`
 * 🟩 [Sunrise](https://github.com/SunriseCommunity/Sunrise) ⭐ 52 | 🐛 0 | 🌐 C# | 📅 2026-11-03 `C#/MIT`
-* 🟩 [g0v0-server](https://github.com/GooGuTeam/g0v0-server) ⭐ 42 | 🐛 16 | 🌐 Python | 📅 2026-11-28 `Python/AGPL-3.0`
+* 🟩 [g0v0-server](https://github.com/GooGuTeam/g0v0-server) ⭐ 42 | 🐛 15 | 🌐 Python | 📅 2026-11-29 `Python/AGPL-3.0`
 
 ***
 
@@ -277,7 +277,7 @@ Different server implementations will be categorized by the games that they're u
 > Developed and published by INUTAN Limited.
 
 * 🟩 [of-ps](https://github.com/byzp/of-ps) ⭐ 43 | 🐛 2 | 🌐 Python | 📅 2026-11-26 `Python/AGPL-3.0`
-* 🟩 [LoLo](https://github.com/BanterSR/Lolo) ⭐ 36 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-24 `Go/Apache-2.0`
+* 🟩 [LoLo](https://github.com/BanterSR/Lolo) ⭐ 38 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-24 `Go/Apache-2.0`
 
 ***
 
@@ -287,7 +287,7 @@ Different server implementations will be categorized by the games that they're u
 > Developed and published by Kuro Games.
 
 * 🟥 [AscNet](https://github.com/rafi1212122/AscNet) ⭐ 100 | 🐛 1 | 🌐 C# | 📅 2026-04-04 `C#/ARR`
-  * 🟩 [InfiniteLoop](https://github.com/reiserFSs/InfiniteLoop) ⭐ 76 | 🐛 3 | 🌐 HTML | 📅 2026-11-28
+  * 🟩 [InfiniteLoop](https://github.com/reiserFSs/InfiniteLoop) ⭐ 77 | 🐛 3 | 🌐 HTML | 📅 2026-11-28
   * 🟥 [Lucia](https://github.com/yoncodes/Lucia) ⭐ 11 | 🐛 0 | 🌐 C# | 📅 2025-11-24
 
 ***
@@ -297,7 +297,7 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed and published by Gravity.
 
-* 🟩 [rAthena](https://github.com/rathena/rathena) ⭐ 3,681 | 🐛 684 | 🌐 C++ | 📅 2026-11-25 `C/GPL-3.0`
+* 🟩 [rAthena](https://github.com/rathena/rathena) ⭐ 3,681 | 🐛 682 | 🌐 C++ | 📅 2026-11-29 `C/GPL-3.0`
 
 ***
 
@@ -306,7 +306,7 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed and published by Bluepoch.
 
-* 🟩 [enigma](https://github.com/yoncodes/enigma) ⭐ 38 | 🐛 0 | 🌐 Rust | 📅 2026-11-26 `Rust/ARR`
+* 🟩 [enigma](https://github.com/yoncodes/enigma) ⭐ 38 | 🐛 0 | 🌐 Rust | 📅 2026-11-28 `Rust/ARR`
 * 🟥 [sonetto-rs](https://github.com/Yoshk4e/sonetto-rs) ⚠️ Archived `Rust/ARR`
 
 ***
@@ -316,7 +316,7 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed and published by Amazing Seasun Games.
 
-* 🟩 [MikuSB](https://github.com/MikuLeaks/MikuSB) ⭐ 877 | 🐛 30 | 🌐 C# | 📅 2026-09-20 `C#/MIT`
+* 🟩 [MikuSB](https://github.com/MikuLeaks/MikuSB) ⭐ 881 | 🐛 30 | 🌐 C# | 📅 2026-09-20 `C#/MIT`
 
 ***
 
@@ -325,7 +325,7 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed and published by Yostar.
 
-* 🟩 [Nebula](https://github.com/Melledy/Nebula) ⭐ 145 | 🐛 0 | 🌐 Java | 📅 2026-11-19 `Java/AGPL-3.0`
+* 🟩 [Nebula](https://github.com/Melledy/Nebula) ⭐ 146 | 🐛 0 | 🌐 Java | 📅 2026-11-29 `Java/AGPL-3.0`
 
 ***
 
@@ -344,7 +344,7 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed and published by Konami Digital Entertainment.
 
-* 🟩 [YgoMaster](https://github.com/pixeltris/YgoMaster) ⭐ 1,425 | 🐛 14 | 🌐 C# | 📅 2026-11-11 `C#/MIT`
+* 🟩 [YgoMaster](https://github.com/pixeltris/YgoMaster) ⭐ 1,425 | 🐛 15 | 🌐 C# | 📅 2026-11-11 `C#/MIT`
 
 ***
 
@@ -354,7 +354,7 @@ Different server implementations will be categorized by the games that they're u
 > Developed by miHoYo. Published by miHoYo in China and HoYoverse worldwide.
 
 * 🟥 [Yoshunko](https://git.xeondev.com/yoshunko/yoshunko) `Zig/AGPL-3.0`
-  * 🟩 [Remielle](https://github.com/thexeondev/remielle) ⭐ 63 | 🐛 0 | 🌐 Zig | 📅 2026-11-28 `Zig/AGPL-3.0`
+  * 🟩 [Remielle](https://github.com/thexeondev/remielle) ⭐ 64 | 🐛 0 | 🌐 Zig | 📅 2026-11-28 `Zig/AGPL-3.0`
 
 ***
 
@@ -370,9 +370,9 @@ Different server implementations will be categorized by the games that they're u
 > \[!NOTE]
 > Developed and published by Blizzard Entertainment.
 
-* 🟩 [TrinityCore](https://github.com/TrinityCore/TrinityCore) ⭐ 10,913 | 🐛 1,523 | 🌐 C++ | 📅 2026-11-28 `C++/GPL-2.0`
-* 🟩 [AzerothCore](https://github.com/azerothcore/azerothcore-wotlk) ⭐ 9,222 | 🐛 2,248 | 🌐 C++ | 📅 2026-11-28 `C++/GPL-2.0`
-* 🟩 [C-MaNGOS](https://github.com/cmangos/mangos-wotlk) ⭐ 565 | 🐛 66 | 🌐 C++ | 📅 2026-11-27 `C++/GPL-2.0` (WotLK branch)
+* 🟩 [TrinityCore](https://github.com/TrinityCore/TrinityCore) ⭐ 10,915 | 🐛 1,521 | 🌐 C++ | 📅 2026-11-29 `C++/GPL-2.0`
+* 🟩 [AzerothCore](https://github.com/azerothcore/azerothcore-wotlk) ⭐ 9,225 | 🐛 2,213 | 🌐 C++ | 📅 2026-11-29 `C++/GPL-2.0`
+* 🟩 [C-MaNGOS](https://github.com/cmangos/mangos-wotlk) ⭐ 565 | 🐛 66 | 🌐 C++ | 📅 2026-11-29 `C++/GPL-2.0` (WotLK branch)
 
 ***
 
@@ -428,4 +428,4 @@ If you have any questions, feel free to [create an issue](https://github.com/fis
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
