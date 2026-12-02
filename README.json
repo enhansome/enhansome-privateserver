@@ -135,11 +135,11 @@
                 "id": 1141503918,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-30T21:42:35Z",
+                "last_commit": "2026-12-02T06:11:44Z",
                 "open_issues": 1,
                 "owner": "pfyy",
                 "repo": "OpenBachelorS",
-                "stars": 50,
+                "stars": 51,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:35:11.369Z"
@@ -245,7 +245,7 @@
                 "language": "Go",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-21T19:52:44Z",
-                "open_issues": 19,
+                "open_issues": 20,
                 "owner": "catgirl-systems",
                 "repo": "belfast",
                 "stars": 155,
@@ -283,7 +283,7 @@
                 "open_issues": 1,
                 "owner": "gucooing",
                 "repo": "BaPs",
-                "stars": 110,
+                "stars": 109,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:35:11.369Z"
@@ -308,10 +308,10 @@
                 "language": "C#",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-22T14:04:08Z",
-                "open_issues": 1656,
+                "open_issues": 1662,
                 "owner": "OpenRA",
                 "repo": "OpenRA",
-                "stars": 17877,
+                "stars": 17899,
                 "topics": [
                   "command-and-conquer",
                   "cross-platform",
@@ -351,8 +351,8 @@
                 "id": 535067147,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-16T15:44:42Z",
-                "open_issues": 65,
+                "last_commit": "2026-12-01T18:16:05Z",
+                "open_issues": 66,
                 "owner": "SapiensAnatis",
                 "repo": "Dawnshard",
                 "stars": 156,
@@ -456,11 +456,11 @@
                 "id": 1327133538,
                 "language": "C#",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T17:04:37Z",
-                "open_issues": 49,
+                "last_commit": "2026-12-01T19:59:47Z",
+                "open_issues": 52,
                 "owner": "SP-Tushonka",
                 "repo": "server-csharp",
-                "stars": 70,
+                "stars": 71,
                 "topics": []
               },
               "first_seen": "2026-09-15T14:04:48.867Z"
@@ -488,7 +488,7 @@
                 "open_issues": 32,
                 "owner": "EpinelPS",
                 "repo": "EpinelPS",
-                "stars": 622,
+                "stars": 623,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:35:11.369Z"
@@ -559,7 +559,7 @@
                 "open_issues": 153,
                 "owner": "Grasscutters",
                 "repo": "Grasscutter",
-                "stars": 16809,
+                "stars": 16807,
                 "topics": [
                   "java",
                   "kcp",
@@ -690,7 +690,7 @@
                 "open_issues": 27,
                 "owner": "Melledy",
                 "repo": "LunarCore",
-                "stars": 1438,
+                "stars": 1437,
                 "topics": [
                   "game-server"
                 ]
@@ -881,11 +881,11 @@
                 "id": 834966974,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T19:35:55Z",
-                "open_issues": 513,
+                "last_commit": "2026-12-02T05:39:32Z",
+                "open_issues": 512,
                 "owner": "Pumpkin-MC",
                 "repo": "Pumpkin",
-                "stars": 13144,
+                "stars": 13160,
                 "topics": [
                   "docker",
                   "game-server",
@@ -917,7 +917,7 @@
                 "open_issues": 453,
                 "owner": "pmmp",
                 "repo": "PocketMine-MP",
-                "stars": 3575,
+                "stars": 3574,
                 "topics": [
                   "minecraft",
                   "minecraft-server",
@@ -983,11 +983,11 @@
                 "id": 1076860017,
                 "language": "Rust",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T20:15:50Z",
-                "open_issues": 91,
+                "last_commit": "2026-12-02T05:16:16Z",
+                "open_issues": 83,
                 "owner": "Steel-Foundation",
                 "repo": "SteelMC",
-                "stars": 1027,
+                "stars": 1028,
                 "topics": []
               },
               "first_seen": "2026-08-30T14:13:18.723Z"
@@ -1015,7 +1015,7 @@
                 "open_issues": 1,
                 "owner": "Walter-Sparrow",
                 "repo": "lunar-tear",
-                "stars": 1129,
+                "stars": 1134,
                 "topics": [
                   "private-server"
                 ]
@@ -1254,7 +1254,7 @@
                     "open_issues": 3,
                     "owner": "reiserFSs",
                     "repo": "InfiniteLoop",
-                    "stars": 79,
+                    "stars": 82,
                     "topics": [
                       "gacha-game",
                       "live-service",
@@ -1298,7 +1298,7 @@
                 "open_issues": 1,
                 "owner": "rafi1212122",
                 "repo": "AscNet",
-                "stars": 101,
+                "stars": 102,
                 "topics": [
                   "pgr",
                   "private-server",
@@ -1326,11 +1326,11 @@
                 "id": 11489037,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T15:38:45Z",
+                "last_commit": "2026-12-01T23:13:41Z",
                 "open_issues": 685,
                 "owner": "rathena",
                 "repo": "rathena",
-                "stars": 3683,
+                "stars": 3685,
                 "topics": [
                   "c-plus-plus",
                   "education",
@@ -1420,7 +1420,7 @@
                 "open_issues": 30,
                 "owner": "MikuLeaks",
                 "repo": "MikuSB",
-                "stars": 883,
+                "stars": 885,
                 "topics": [
                   "csharp",
                   "dotnet",
@@ -1455,7 +1455,7 @@
                 "open_issues": 0,
                 "owner": "Melledy",
                 "repo": "Nebula",
-                "stars": 146,
+                "stars": 147,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:35:11.369Z"
@@ -1483,7 +1483,7 @@
                 "open_issues": 16,
                 "owner": "pixeltris",
                 "repo": "YgoMaster",
-                "stars": 1425,
+                "stars": 1426,
                 "topics": [
                   "masterduel",
                   "yugioh"
@@ -1549,7 +1549,7 @@
                 "open_issues": 6,
                 "owner": "duosii",
                 "repo": "starpoint",
-                "stars": 291,
+                "stars": 292,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:35:11.369Z"
@@ -1573,11 +1573,11 @@
                 "id": 1204412,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-30T20:57:02Z",
+                "last_commit": "2026-11-30T23:15:12Z",
                 "open_issues": 1521,
                 "owner": "TrinityCore",
                 "repo": "TrinityCore",
-                "stars": 10914,
+                "stars": 10917,
                 "topics": [
                   "hacktoberfest",
                   "linux",
@@ -1602,11 +1602,11 @@
                 "id": 61980658,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-30T01:36:51Z",
-                "open_issues": 2199,
+                "last_commit": "2026-12-01T23:16:24Z",
+                "open_issues": 2211,
                 "owner": "azerothcore",
                 "repo": "azerothcore-wotlk",
-                "stars": 9229,
+                "stars": 9234,
                 "topics": [
                   "azerothcore",
                   "emulator",
@@ -1641,7 +1641,7 @@
                 "id": 5559277,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-30T20:46:25Z",
+                "last_commit": "2026-12-01T21:18:23Z",
                 "open_issues": 66,
                 "owner": "cmangos",
                 "repo": "mangos-wotlk",
@@ -1660,7 +1660,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:52:39.962Z",
+    "last_updated": "2026-12-02T06:26:54.489Z",
     "original_repository_info": {
       "archived": false,
       "description": "A non-exhaustive list of free custom server backend implementations for various games",
@@ -1672,7 +1672,7 @@
       "open_issues": 2,
       "owner": "fishiatee",
       "repo": "awesome-privateserver",
-      "stars": 290,
+      "stars": 292,
       "topics": [
         "awesome",
         "awesome-list",
